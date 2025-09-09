@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turffdict - Turf Booking System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.2.1/",
+    "firebase": "https://aistudiocdn.com/firebase@^12.2.1"
+  }
+}
+</script>
+    <!-- Firebase SDK -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+      import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+      // Your web app's Firebase configuration will be used in firebaseConfig.ts
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.5s ease-in-out forwards;
+      }
+      /* Global Styles */
+      body {
+        background-color: #0f172a; /* slate-900 */
+        color: #e2e8f0; /* slate-200 */
+        font-family: sans-serif;
+      }
+      /* Custom scrollbar for Webkit browsers */
+      .horizontal-scrollbar::-webkit-scrollbar {
+          height: 6px;
+      }
+      .horizontal-scrollbar::-webkit-scrollbar-track {
+          background: #1e293b; /* slate-800 */
+          border-radius: 10px;
+      }
+      .horizontal-scrollbar::-webkit-scrollbar-thumb {
+          background: #475569; /* slate-600 */
+          border-radius: 10px;
+      }
+      .horizontal-scrollbar::-webkit-scrollbar-thumb:hover {
+          background: #64748b; /* slate-500 */
+      }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

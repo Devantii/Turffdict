@@ -1,0 +1,5 @@
+{
+  "name": "Turffdict - Turf Booking System",
+  "description": "A web application for booking football turfs, featuring separate user and admin logins.",
+  "requestFramePermissions": []
+}
